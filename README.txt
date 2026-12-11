@@ -34,4 +34,6 @@ NOTES
 - Birthday countdown is set to December 20, 2026, using the visitor's local time.
 - The website is responsive for phones and laptops.
 - Fonts load from Google Fonts; an internet connection is needed for those fonts.
+- On Netlify, _headers allows the slideshow's inline and CDN scripts but blocks
+  the injected badge script. Update the policy if you add scripts from another source.
 - This is a starter version with six photo placeholders and one song slot.
